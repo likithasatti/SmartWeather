@@ -3,7 +3,7 @@ from django.contrib import messages
 import requests
 import datetime
 
-UNSPLASH_ACCESS_KEY = 'SQaNV2TLh-aCZvGHR1rPvT5QQO--p1ca9JDCoPQrZX0'
+UNSPLASH_ACCESS_KEY = ''
 
 # NEW: Home page with welcome message
 def homepage(request):
@@ -16,7 +16,7 @@ def weather_view(request):
     else:
         city = 'Indore'
 
-    weather_url = f'http://api.openweathermap.org/data/2.5/weather?q={city}&appid=81abfeeb59f87cfe837d55052bd6bb18'
+    weather_url = f'http://api.openweathermap.org/data/2.5/weather?q={city}&appid="" '
     PARAMS = {'units': 'metric'}
     image_url = '/static/default.jpg'
 
